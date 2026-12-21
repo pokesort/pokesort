@@ -98,18 +98,7 @@ export default function Home() {
             count={counts["detective"]}
             href="/detective"
             sprite="detective"
-            isNew={true}
           />          
-        </div>
-
-        <div>
-          <p className="coming-soon">
-            {t(`home.construction-1`)}<b>
-              <Link href="/construction">
-                {t(`home.construction-2`)}
-              </Link>
-            </b>
-          </p>
         </div>
 
         <h2>{t(`home.extras`)}</h2>
